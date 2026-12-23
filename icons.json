@@ -1,6 +1,6 @@
 {
   "name": "图标数据集合",
-  "description": "共5456个图标，导出时间：2026-12-22 13:47:21",
+  "description": "共5464个图标，导出时间：2026-12-23 13:00:23",
   "icons": [
     {
       "name": "lige",
@@ -20251,6 +20251,10 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Fitness.png"
     },
     {
+      "name": "Apple_Intelligence",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Intelligence.png"
+    },
+    {
       "name": "Apple_Music",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Music.png"
     },
@@ -20415,6 +20419,10 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China_Map.png"
     },
     {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Claude.png"
+    },
+    {
       "name": "Cloudflare",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png"
     },
@@ -20429,6 +20437,10 @@
     {
       "name": "Clubhouse_2",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Clubhouse_2.png"
+    },
+    {
+      "name": "Codex",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Codex.png"
     },
     {
       "name": "Copilot",
@@ -20635,6 +20647,14 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png"
     },
     {
+      "name": "GitHub_1",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub_1.png"
+    },
+    {
+      "name": "GitHub_2",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub_2.png"
+    },
+    {
       "name": "GitHub_Letter",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub_Letter.png"
     },
@@ -20651,6 +20671,10 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google.png"
     },
     {
+      "name": "Google_Antigravity",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Antigravity.png"
+    },
+    {
       "name": "Google_Drive",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Drive.png"
     },
@@ -20661,6 +20685,10 @@
     {
       "name": "Google_Search",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png"
+    },
+    {
+      "name": "Google_Voice",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Voice.png"
     },
     {
       "name": "HBO",
@@ -21149,6 +21177,10 @@
     {
       "name": "Siri",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Siri.png"
+    },
+    {
+      "name": "Siri_AI",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Siri_AI.png"
     },
     {
       "name": "Sling_TV",
